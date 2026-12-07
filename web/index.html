@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10131d">
+  <meta name="description" content="GÜN SAYAR ile yeni yıla ve özel günlere kalan zamanı takip et.">
+  <title>GÜN SAYAR</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="GÜN SAYAR ana sayfa"><span class="brand-mark">G</span><span>GÜN SAYAR</span></a>
+    <span class="top-note">Zamanı say, keyfine bak.</span>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <p class="eyebrow">BİR SONRAKİ BÜYÜK AN</p>
+      <h1 id="target-title">Yeni Yıla Kalan Süre</h1>
+      <p id="target-date" class="muted"></p>
+      <div class="countdown" aria-live="off">
+        <div class="time-card"><strong id="days">0</strong><span>GÜN</span></div>
+        <div class="time-card"><strong id="hours">00</strong><span>SAAT</span></div>
+        <div class="time-card"><strong id="minutes">00</strong><span>DAKİKA</span></div>
+        <div class="time-card"><strong id="seconds">00</strong><span>SANİYE</span></div>
+      </div>
+      <div class="actions">
+        <button id="new-year" class="button primary">Yeni Yıl</button>
+        <label class="date-label" for="custom-date">Tarih seç</label>
+        <input id="custom-date" type="datetime-local">
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading"><div><p class="eyebrow">TAKVİM</p><h2>Yaklaşan özel günler</h2></div></div>
+      <div id="events" class="event-grid"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading"><div><p class="eyebrow">VAKİT GEÇİR</p><h2>Bir şeyler yap</h2></div></div>
+      <div class="activity-grid">
+        <article class="activity-card"><span class="activity-icon">✦</span><h3>Hızlı karar</h3><p>Aklındaki seçenekler arasında rastgele seçim yap.</p><button id="decision" class="button secondary">Benim yerime seç</button><p id="decision-result" class="result" aria-live="polite"></p></article>
+        <article class="activity-card"><span class="activity-icon">⌁</span><h3>Mini mola</h3><p>Bir dakikalık nefes ve odak molası.</p><button id="break-timer" class="button secondary">60 saniye başlat</button><p id="break-result" class="result" aria-live="polite">Hazır</p></article>
+        <article class="activity-card"><span class="activity-icon">?</span><h3>Günün sorusu</h3><p id="question">Bir süper gücün olsaydı ne olurdu?</p><button id="next-question" class="button secondary">Başka soru</button></article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading"><div><p class="eyebrow">YASAL İÇERİK</p><h2>İzle ve oyna</h2></div></div>
+      <div class="link-grid">
+        <a class="link-card" href="https://www.netflix.com/" target="_blank" rel="noopener noreferrer"><span>NETFLIX</span><strong>Film ve diziler</strong><small>Katalog ve erişim bölgeye göre değişir ↗</small></a>
+        <a class="link-card" href="https://store.steampowered.com/" target="_blank" rel="noopener noreferrer"><span>STEAM</span><strong>PC oyunları</strong><small>Resmî satın alma ve indirme ↗</small></a>
+        <a class="link-card" href="https://www.rockstargames.com/games/vicecity" target="_blank" rel="noopener noreferrer"><span>ROCKSTAR GAMES</span><strong>GTA: Vice City</strong><small>Resmî oyun sayfası ↗</small></a>
+        <a class="link-card" href="https://www.rockstargames.com/games/sanandreas" target="_blank" rel="noopener noreferrer"><span>ROCKSTAR GAMES</span><strong>GTA: San Andreas</strong><small>Resmî oyun sayfası ↗</small></a>
+      </div>
+    </section>
+    <footer>GÜN SAYAR <span>·</span> İlk prototip</footer>
+  </main>
+  <script src="../shared/events.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
