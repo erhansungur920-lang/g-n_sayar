@@ -13,51 +13,44 @@
     <a class="brand" href="#" aria-label="GÜN SAYAR ana sayfa"><span class="brand-mark">G</span><span>GÜN SAYAR</span></a>
     <span class="top-note">Zamanı say, keyfine bak.</span>
   </header>
-
   <main class="shell">
     <section class="hero">
-      <p class="eyebrow">BİR SONRAKİ BÜYÜK AN</p>
-      <h1 id="target-title">Yeni Yıla Kalan Süre</h1>
-      <p id="target-date" class="muted"></p>
+      <p class="eyebrow">BİR SONRAKİ BÜYÜK AN</p><h1 id="target-title">Yeni Yıla Kalan Süre</h1><p id="target-date" class="muted"></p>
       <div class="countdown" aria-live="off">
-        <div class="time-card"><strong id="days">0</strong><span>GÜN</span></div>
-        <div class="time-card"><strong id="hours">00</strong><span>SAAT</span></div>
-        <div class="time-card"><strong id="minutes">00</strong><span>DAKİKA</span></div>
-        <div class="time-card"><strong id="seconds">00</strong><span>SANİYE</span></div>
+        <div class="time-card"><strong id="days">0</strong><span>GÜN</span></div><div class="time-card"><strong id="hours">00</strong><span>SAAT</span></div><div class="time-card"><strong id="minutes">00</strong><span>DAKİKA</span></div><div class="time-card"><strong id="seconds">00</strong><span>SANİYE</span></div>
       </div>
-      <div class="actions">
-        <button id="new-year" class="button primary">Yeni Yıl</button>
-        <label class="date-label" for="custom-date">Tarih seç</label>
-        <input id="custom-date" type="datetime-local">
-      </div>
+      <div class="actions"><button id="new-year" class="button primary">Yeni Yıl</button><label class="date-label" for="custom-date">Tarih seç</label><input id="custom-date" type="datetime-local"></div>
     </section>
-
-    <section class="section">
-      <div class="section-heading"><div><p class="eyebrow">TAKVİM</p><h2>Yaklaşan özel günler</h2></div></div>
-      <div id="events" class="event-grid"></div>
-    </section>
-
-    <section class="section">
-      <div class="section-heading"><div><p class="eyebrow">VAKİT GEÇİR</p><h2>Bir şeyler yap</h2></div></div>
+    <section class="section"><div class="section-heading"><div><p class="eyebrow">TAKVİM</p><h2>Yaklaşan özel günler</h2></div></div><div id="events" class="event-grid"></div></section>
+    <section class="section"><div class="section-heading"><div><p class="eyebrow">VAKİT GEÇİR</p><h2>Mini aktiviteler</h2></div></div>
       <div class="activity-grid">
-        <article class="activity-card"><span class="activity-icon">✦</span><h3>Hızlı karar</h3><p>Aklındaki seçenekler arasında rastgele seçim yap.</p><button id="decision" class="button secondary">Benim yerime seç</button><p id="decision-result" class="result" aria-live="polite"></p></article>
-        <article class="activity-card"><span class="activity-icon">⌁</span><h3>Mini mola</h3><p>Bir dakikalık nefes ve odak molası.</p><button id="break-timer" class="button secondary">60 saniye başlat</button><p id="break-result" class="result" aria-live="polite">Hazır</p></article>
+        <article class="activity-card"><span class="activity-icon">✦</span><h3>Hızlı karar</h3><p>Ne yapacağına karar veremiyorsan şansa bırak.</p><button id="decision" class="button secondary">Benim yerime seç</button><p id="decision-result" class="result" aria-live="polite"></p></article>
+        <article class="activity-card"><span class="activity-icon">⌁</span><h3>Odak molası</h3><p>Bir dakikalık nefes ve odak molası.</p><button id="break-timer" class="button secondary">60 saniye başlat</button><p id="break-result" class="result" aria-live="polite">Hazır</p></article>
         <article class="activity-card"><span class="activity-icon">?</span><h3>Günün sorusu</h3><p id="question">Bir süper gücün olsaydı ne olurdu?</p><button id="next-question" class="button secondary">Başka soru</button></article>
+        <article class="activity-card"><span class="activity-icon">▦</span><h3>Sayı tahmin</h3><p>1 ile 20 arasında tuttuğum sayıyı bul.</p><div class="guess-row"><input id="guess-input" type="number" min="1" max="20" placeholder="1-20"><button id="guess-button" class="button secondary">Tahmin et</button></div><p id="guess-result" class="result" aria-live="polite">Bir sayı tuttum.</p></article>
+        <article class="activity-card"><span class="activity-icon">⌛</span><h3>Geri sayım kronometresi</h3><p>5 dakikalık mini görev başlat.</p><button id="five-minute" class="button secondary">5 dakika başlat</button><p id="five-result" class="result" aria-live="polite">Hazır</p></article>
       </div>
     </section>
-
-    <section class="section">
-      <div class="section-heading"><div><p class="eyebrow">YASAL İÇERİK</p><h2>İzle ve oyna</h2></div></div>
+    <section class="section"><div class="section-heading"><div><p class="eyebrow">NETFLIX TÜRKİYE</p><h2>Film ve dizi keşfet</h2><p class="muted">Bunlar Netflix'in resmî katalog bağlantılarıdır. İzlemek için Netflix hesabı gerekir; içerik uygunluğu ülkeye ve zamana göre değişebilir.</p></div></div>
+      <div class="movie-grid">
+        <a class="movie-card" href="https://www.netflix.com/title/81231974" target="_blank" rel="noopener noreferrer"><span class="movie-tag">DRAM</span><strong>Bir Başkadır</strong><small>Netflix'te görüntüle ↗</small></a>
+        <a class="movie-card" href="https://www.netflix.com/title/80192098" target="_blank" rel="noopener noreferrer"><span class="movie-tag">SUÇ / DRAM</span><strong>La Casa de Papel</strong><small>Netflix'te görüntüle ↗</small></a>
+        <a class="movie-card" href="https://www.netflix.com/title/80057281" target="_blank" rel="noopener noreferrer"><span class="movie-tag">BİLİM KURGU</span><strong>Stranger Things</strong><small>Netflix'te görüntüle ↗</small></a>
+        <a class="movie-card" href="https://www.netflix.com/title/80189685" target="_blank" rel="noopener noreferrer"><span class="movie-tag">AKSİYON</span><strong>The Witcher</strong><small>Netflix'te görüntüle ↗</small></a>
+        <a class="movie-card" href="https://www.netflix.com/title/812166 ◎" target="_blank" rel="noopener noreferrer"><span class="movie-tag">TÜRK FİLMİ</span><strong>Netflix Türkiye kataloğu</strong><small>Güncel filmleri keşfet ↗</small></a>
+        <a class="movie-card" href="https://www.netflix.com/tr/browse/genre/34399" target="_blank" rel="noopener noreferrer"><span class="movie-tag">KATALOG</span><strong>Tüm filmler</strong><small>Netflix film kataloğunu aç ↗</small></a>
+      </div>
+    </section>
+    <section class="section"><div class="section-heading"><div><p class="eyebrow">YASAL OYUNLAR</p><h2>Oyna ve keşfet</h2></div></div>
       <div class="link-grid">
-        <a class="link-card" href="https://www.netflix.com/" target="_blank" rel="noopener noreferrer"><span>NETFLIX</span><strong>Film ve diziler</strong><small>Katalog ve erişim bölgeye göre değişir ↗</small></a>
         <a class="link-card" href="https://store.steampowered.com/" target="_blank" rel="noopener noreferrer"><span>STEAM</span><strong>PC oyunları</strong><small>Resmî satın alma ve indirme ↗</small></a>
         <a class="link-card" href="https://www.rockstargames.com/games/vicecity" target="_blank" rel="noopener noreferrer"><span>ROCKSTAR GAMES</span><strong>GTA: Vice City</strong><small>Resmî oyun sayfası ↗</small></a>
         <a class="link-card" href="https://www.rockstargames.com/games/sanandreas" target="_blank" rel="noopener noreferrer"><span>ROCKSTAR GAMES</span><strong>GTA: San Andreas</strong><small>Resmî oyun sayfası ↗</small></a>
+        <a class="link-card" href="https://www.crazygames.com/" target="_blank" rel="noopener noreferrer"><span>WEB OYUNLARI</span><strong>Tarayıcı oyunları</strong><small>İndirmesiz oyun kataloğu ↗</small></a>
       </div>
     </section>
-    <footer>GÜN SAYAR <span>·</span> İlk prototip</footer>
+    <footer>GÜN SAYAR <span>·</span> PC sürümü önizlemesi</footer>
   </main>
-  <script src="../shared/events.js"></script>
-  <script src="./app.js"></script>
+  <script src="../shared/events.js"></script><script src="./app.js"></script>
 </body>
 </html>
