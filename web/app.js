@@ -72,3 +72,20 @@ $("break-timer").addEventListener("click", () => {
 setTarget(nextNewYear(), "Yeni Yıla Kalan Süre");
 renderEvents();
 setInterval(updateCountdown, 1000);
+
+let secretNumber = Math.floor(Math.random() * 20) + 1;
+$("guess-button").addEventListener("click", () => {
+  const value = Number($("guess-input").value);
+  if (!Number.isInteger(value) || value < 1 || value > 20) { $("guess-result").textContent = "1 ile 20 arasında bir sayı gir."; return; }
+  if (value === secretNumber) { $("guess-result").textContent = "Bildin! Yeni sayı tuttum."; secretNumber = Math.floor(Math.random() * 20) + 1; }
+  else $("guess-result").textContent = value < secretNumber ? "Daha büyük bir sayı dene." : "Daha küçük bir sayı dene.";
+});
+$("five-minute").addEventListener("click", () => {
+  let remaining = 300;
+  $("five-result").textContent = "05:00";
+  const interval = setInterval(() => {
+    remaining--;
+    $("five-result").textContent = String(Math.floor(remaining/60)).padStart(2,"0") + ":" + String(remaining%60).padStart(2,"0");
+    if (remaining <= 0) { clearInterval(interval); $("five-result").textContent = "Görev süresi tamamlandı!"; }
+  },1000);
+});
